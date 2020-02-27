@@ -1,2 +1,0 @@
-GridDB
-_Sidebar
