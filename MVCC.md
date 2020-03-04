@@ -1,0 +1,1 @@
+MVCC（MultiVersion Concurrency Control：多版型同時実行制御）とは、マルチユーザ環境におけるデータベースの性能を向上させる高度な技術です。
