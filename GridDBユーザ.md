@@ -1,0 +1,1 @@
+GridDBユーザとは、GridDBの運用／開発を行なうGridDBのユーザを指します。GridDBのユーザには、このGridDBユーザとインストール時に作成される[OSユーザ](OSユーザ)（gsadm）の2種類があります。
